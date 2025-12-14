@@ -1,0 +1,34 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# Build output
+**/[Bb]in/
+**/[Oo]bj/
+**/[Dd]ebug/
+**/[Rr]elease/
+
+# NuGet
+**/packages/
+*.nupkg
+*.snupkg
+
+# Test results
+TestResults/
+
+# Rider / JetBrains
+.idea/
+
+# OS / tooling
+.DS_Store
+Thumbs.db
+*.log
+
+# Do not commit TSLab binaries if referenced locally
+**/TSLab*.dll
+**/TSLab*.pdb
+**/TSLab*.xml
