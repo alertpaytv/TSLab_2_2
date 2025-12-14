@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>TALab</AssemblyName>
+    <RootNamespace>TALab</RootNamespace>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(OS)' == 'Windows_NT'">
+    <TargetFramework>net472</TargetFramework>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(OS)' != 'Windows_NT'">
+    <TargetFramework>netstandard2.0</TargetFramework>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <TSLabLibDir>$(MSBuildProjectDirectory)/../lib</TSLabLibDir>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="Exists('$(TSLabLibDir)/TSLab.Script.dll')">
+    <DefineConstants>$(DefineConstants);TSLAB</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup Condition="Exists('$(TSLabLibDir)/TSLab.Script.dll')">
+    <Reference Include="TSLab.Script">
+      <HintPath>$(TSLabLibDir)/TSLab.Script.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="TSLab.Script.Handlers">
+      <HintPath>$(TSLabLibDir)/TSLab.Script.Handlers.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="TSLab.Script.Helpers">
+      <HintPath>$(TSLabLibDir)/TSLab.Script.Helpers.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>
