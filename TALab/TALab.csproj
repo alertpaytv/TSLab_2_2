@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <AssemblyName>TVindicators</AssemblyName>
-    <RootNamespace>TVindicators</RootNamespace>
+    <AssemblyName>TALab</AssemblyName>
+    <RootNamespace>TALab</RootNamespace>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
   </PropertyGroup>
 

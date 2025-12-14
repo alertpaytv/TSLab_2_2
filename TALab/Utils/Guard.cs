@@ -1,6 +1,6 @@
 using System;
 
-namespace TVindicators.Utils
+namespace TALab.Utils
 {
     internal static class Guard
     {

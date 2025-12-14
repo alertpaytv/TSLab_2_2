@@ -1,4 +1,4 @@
-namespace TVindicators.Indicators
+namespace TALab.Indicators
 {
     public abstract class IndicatorBase
     {

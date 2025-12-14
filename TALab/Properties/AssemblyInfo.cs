@@ -1,11 +1,11 @@
 using System.Reflection;
 using System.Runtime.InteropServices;
 
-[assembly: AssemblyTitle("TVindicators")]
+[assembly: AssemblyTitle("TALab")]
 [assembly: AssemblyDescription("TSLab indicators and handlers")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("")]
-[assembly: AssemblyProduct("TVindicators")]
+[assembly: AssemblyProduct("TALab")]
 [assembly: AssemblyCopyright("")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]

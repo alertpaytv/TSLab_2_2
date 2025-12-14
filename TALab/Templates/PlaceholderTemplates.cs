@@ -1,4 +1,4 @@
-namespace TVindicators.Templates
+namespace TALab.Templates
 {
     public static class PlaceholderTemplates
     {
